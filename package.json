@@ -1,0 +1,33 @@
+{
+  "name": "thien-co",
+  "version": "1.0.0",
+  "description": "Thiên Cơ — bản đồ sao chiêm tinh chính xác (Swiss Ephemeris), diễn giải tâm lý, Tarot 78 lá, nhân số học, vận khí. Web app tiếng Việt chạy cục bộ.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs && node test/psych-verify.mjs",
+    "test:astro": "node test/verify.mjs",
+    "test:psych": "node test/psych-verify.mjs",
+    "test:browser": "node test/browser-psych-check.mjs",
+    "verify:horizons": "node test/verify-horizons.mjs"
+  },
+  "keywords": [
+    "astrology",
+    "natal-chart",
+    "swiss-ephemeris",
+    "tarot",
+    "numerology",
+    "vietnamese"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "luxon": "^3.7.2",
+    "qrcode-generator": "^2.0.4",
+    "sweph": "^2.10.4",
+    "tz-lookup": "^6.1.25"
+  }
+}

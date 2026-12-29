@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-12-29T09:24:05.306Z",
+  "engine": "Swiss Ephemeris 2.10.04",
+  "reference": "NASA/JPL Horizons DE441, geocentric apparent ecliptic of date (ObsEcLon)",
+  "epochs": [
+    {
+      "label": "J2000",
+      "jd": 2451545,
+      "rows": [
+        {
+          "body": "sun",
+          "swephLon": 280.368919,
+          "horizonsLon": 280.368909,
+          "diffArcsec": 0.034,
+          "ok": true
+        },
+        {
+          "body": "moon",
+          "swephLon": 223.323751,
+          "horizonsLon": 223.323786,
+          "diffArcsec": -0.124,
+          "ok": true
+        },
+        {
+          "body": "mercury",
+          "swephLon": 271.889277,
+          "horizonsLon": 271.88927,
+          "diffArcsec": 0.025,
+          "ok": true
+        },
+        {
+          "body": "venus",
+          "swephLon": 241.565788,
+          "horizonsLon": 241.565779,
+          "diffArcsec": 0.032,
+          "ok": true
+        },
+        {
+          "body": "mars",
+          "swephLon": 327.963303,
+          "horizonsLon": 327.963292,
+          "diffArcsec": 0.037,
+          "ok": true
+        },
+        {
+          "body": "jupiter",
+          "swephLon": 25.253087,
+          "horizonsLon": 25.253074,
+          "diffArcsec": 0.049,
+          "ok": true
+        },
+        {
+          "body": "saturn",
+          "swephLon": 40.395663,
+          "horizonsLon": 40.395649,
+          "diffArcsec": 0.051,
+          "ok": true
+        },
+        {
+          "body": "uranus",
+          "swephLon": 314.809188,
+          "horizonsLon": 314.809174,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "neptune",
+          "swephLon": 303.193013,
+          "horizonsLon": 303.193,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "pluto",
+          "swephLon": 251.454779,
+          "horizonsLon": 251.454764,
+          "diffArcsec": 0.054,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "label": "1995-05-15 01:30 UT",
+      "jd": 2449852.5625,
+      "rows": [
+        {
+          "body": "sun",
+          "swephLon": 53.777529,
+          "horizonsLon": 53.777516,
+          "diffArcsec": 0.045,
+          "ok": true
+        },
+        {
+          "body": "moon",
+          "swephLon": 236.54778,
+          "horizonsLon": 236.547781,
+          "diffArcsec": -0.003,
+          "ok": true
+        },
+        {
+          "body": "mercury",
+          "swephLon": 74.895071,
+          "horizonsLon": 74.895058,
+          "diffArcsec": 0.045,
+          "ok": true
+        },
+        {
+          "body": "venus",
+          "swephLon": 27.684489,
+          "horizonsLon": 27.684476,
+          "diffArcsec": 0.045,
+          "ok": true
+        },
+        {
+          "body": "mars",
+          "swephLon": 145.434147,
+          "horizonsLon": 145.434134,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "jupiter",
+          "swephLon": 252.652329,
+          "horizonsLon": 252.652315,
+          "diffArcsec": 0.049,
+          "ok": true
+        },
+        {
+          "body": "saturn",
+          "swephLon": 352.574347,
+          "horizonsLon": 352.574334,
+          "diffArcsec": 0.049,
+          "ok": true
+        },
+        {
+          "body": "uranus",
+          "swephLon": 300.435134,
+          "horizonsLon": 300.43512,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "neptune",
+          "swephLon": 295.471774,
+          "horizonsLon": 295.471761,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "pluto",
+          "swephLon": 239.383982,
+          "horizonsLon": 239.383966,
+          "diffArcsec": 0.057,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "label": "2024-11-20 18:45 UT",
+      "jd": 2460635.28125,
+      "rows": [
+        {
+          "body": "sun",
+          "swephLon": 238.940052,
+          "horizonsLon": 238.940039,
+          "diffArcsec": 0.045,
+          "ok": true
+        },
+        {
+          "body": "moon",
+          "swephLon": 122.660075,
+          "horizonsLon": 122.660068,
+          "diffArcsec": 0.025,
+          "ok": true
+        },
+        {
+          "body": "mercury",
+          "swephLon": 260.689741,
+          "horizonsLon": 260.689729,
+          "diffArcsec": 0.044,
+          "ok": true
+        },
+        {
+          "body": "venus",
+          "swephLon": 280.707522,
+          "horizonsLon": 280.70751,
+          "diffArcsec": 0.044,
+          "ok": true
+        },
+        {
+          "body": "mars",
+          "swephLon": 124.523337,
+          "horizonsLon": 124.523324,
+          "diffArcsec": 0.046,
+          "ok": true
+        },
+        {
+          "body": "jupiter",
+          "swephLon": 78.504635,
+          "horizonsLon": 78.504622,
+          "diffArcsec": 0.047,
+          "ok": true
+        },
+        {
+          "body": "saturn",
+          "swephLon": 342.716333,
+          "horizonsLon": 342.71632,
+          "diffArcsec": 0.047,
+          "ok": true
+        },
+        {
+          "body": "uranus",
+          "swephLon": 55.088636,
+          "horizonsLon": 55.088623,
+          "diffArcsec": 0.047,
+          "ok": true
+        },
+        {
+          "body": "neptune",
+          "swephLon": 357.214887,
+          "horizonsLon": 357.214874,
+          "diffArcsec": 0.047,
+          "ok": true
+        },
+        {
+          "body": "pluto",
+          "swephLon": 300.016808,
+          "horizonsLon": 300.016795,
+          "diffArcsec": 0.046,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "label": "1988-02-29 06:15 UT",
+      "jd": 2447220.7604166665,
+      "rows": [
+        {
+          "body": "sun",
+          "swephLon": 339.882375,
+          "horizonsLon": 339.882365,
+          "diffArcsec": 0.036,
+          "ok": true
+        },
+        {
+          "body": "moon",
+          "swephLon": 122.986615,
+          "horizonsLon": 122.986641,
+          "diffArcsec": -0.093,
+          "ok": true
+        },
+        {
+          "body": "mercury",
+          "swephLon": 314.23116,
+          "horizonsLon": 314.231149,
+          "diffArcsec": 0.042,
+          "ok": true
+        },
+        {
+          "body": "venus",
+          "swephLon": 23.009891,
+          "horizonsLon": 23.009882,
+          "diffArcsec": 0.034,
+          "ok": true
+        },
+        {
+          "body": "mars",
+          "swephLon": 274.60519,
+          "horizonsLon": 274.605179,
+          "diffArcsec": 0.04,
+          "ok": true
+        },
+        {
+          "body": "jupiter",
+          "swephLon": 28.297313,
+          "horizonsLon": 28.2973,
+          "diffArcsec": 0.046,
+          "ok": true
+        },
+        {
+          "body": "saturn",
+          "swephLon": 271.145486,
+          "horizonsLon": 271.145472,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "uranus",
+          "swephLon": 270.503904,
+          "horizonsLon": 270.503891,
+          "diffArcsec": 0.047,
+          "ok": true
+        },
+        {
+          "body": "neptune",
+          "swephLon": 279.707132,
+          "horizonsLon": 279.707119,
+          "diffArcsec": 0.048,
+          "ok": true
+        },
+        {
+          "body": "pluto",
+          "swephLon": 222.520837,
+          "horizonsLon": 222.52082,
+          "diffArcsec": 0.061,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "worstAbsArcsec": 0.124,
+  "allPass": true
+}
