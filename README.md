@@ -28,7 +28,16 @@ Mở **http://127.0.0.1:8686** (tự mở bằng `KHOI-DONG.bat`). Cổng mặc 
 5. Điện thoại không mở được? Kiểm tra cùng Wi-Fi (hoặc bật điểm phát sóng từ điện thoại rồi cho máy tính nối vào), và mở cổng 8686 trong Windows Firewall bằng PowerShell quyền Administrator:
    `netsh advfirewall firewall add rule name="Thien Co 8686" dir=in action=allow protocol=TCP localport=8686 profile=private`
 
-> Lưu ý: đường dẫn LAN chỉ dùng trong mạng nội bộ. Muốn gửi cho người ở xa qua internet thì cần đưa ra ngoài bằng tunnel (cloudflared/ngrok…) — app không tự làm việc đó.
+> Lưu ý: đường dẫn LAN chỉ dùng trong mạng nội bộ và chỉ mở được khi máy tính đang bật server.
+
+### Link công khai — không cần máy tính bật (GitHub Pages)
+
+**https://olcphm-ctrl.github.io/thien-co/#/psyche**
+
+- Bản tĩnh của `public/` nằm trong `docs/`, được GitHub Pages phục vụ tại `/thien-co/`. Gửi link này cho bạn gái là cô ấy làm được ngay trên điện thoại/máy tính, kể cả khi máy bạn đã tắt.
+- Bản tĩnh chạy đủ: **trắc nghiệm tâm lý 68 câu** (kết quả lưu `localStorage` trên máy người làm), **Tarot 78 lá**, **Nhân số học**. Bản đồ sao (Swiss Ephemeris) và Vận khí cần máy chủ Node cục bộ — mở `#/chart` / `#/transits` ở bản tĩnh sẽ hiện thông báo hướng dẫn chạy `KHOI-DONG.bat`.
+- Phát hiện bản tĩnh: frontend gọi `api/health` tương đối; không có `/api` thì bật `offline` — tự chuyển `#/psyche`, thẻ chia sẻ đổi thành "link trang hiện tại" (không QR LAN), ẩn form tính lá số.
+- Cập nhật bản công khai: sửa `public/`, chép `public/` → `docs/` (`robocopy public docs /MIR`), rồi `git add -A && git commit -m "..." && git push` — Pages tự build lại từ `/docs`.
 
 ## Kiểm chứng
 
@@ -38,9 +47,10 @@ npm run verify:horizons  :: gọi lại API NASA/JPL Horizons (cần internet) v
 npm run test:astro    :: chỉ bộ 35 kiểm tra thiên văn + HTTP
 npm run test:psych    :: chỉ bộ 37 kiểm tra chấm điểm tâm lý
 npm run test:browser  :: Chrome headless qua CDP kiểm tra tab Tâm lý (server phải đang chạy)
+npm run test:static   :: dựng server tĩnh nội bộ phục vụ docs/ tại /thien-co/ (không /api) + Chrome headless kiểm tra bản tĩnh
 ```
 
-Kết quả hiện tại: **35/35 (thiên văn/HTTP) + 37/37 (tâm lý) pass**.
+Kết quả hiện tại: **35/35 (thiên văn/HTTP) + 37/37 (tâm lý) + 20/20 (trình duyệt, bản cục bộ) + 13/13 (bản tĩnh dưới đường dẫn con) pass**.
 
 ### Độ chính xác thiên văn
 

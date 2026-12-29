@@ -10,6 +10,7 @@
     "test:astro": "node test/verify.mjs",
     "test:psych": "node test/psych-verify.mjs",
     "test:browser": "node test/browser-psych-check.mjs",
+    "test:static": "node test/static-subpath-check.mjs",
     "verify:horizons": "node test/verify-horizons.mjs"
   },
   "keywords": [
